@@ -1,101 +1,62 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Excuse Generator 3000</title>
-        <style>
-            body {
-                font-family: Arial, sans-serif;
-                text-align: center;
-                margin-top: 50px;
-            }
-
-            .excuse {
-                margin: 20px;
-                padding: 20px;
-                background-color: #f0f0f0;
-                border-radius: 10px;
-                width: 50%;
-                margin-left: auto;
-                margin-right: auto;
-                font-size: 18px;
-            }
-
-            button {
-                padding: 10px 20px;
-                font-size: 16px;
-                margin: 10px;
-                cursor: pointer;
-                background-color: #4CAF50;
-                color: white;
-                border: none;
-                border-radius: 5px;
-            }
-
-            button:hover {
-                background-color: #45a049;
-            }
-
-            /* Loader styles */
-            .loader {
-                border: 8px solid #f3f3f3;
-                border-top: 8px solid #3498db;
-                border-radius: 50%;
-                width: 60px;
-                height: 60px;
-                animation: spin 2s linear infinite;
-                margin: 20px auto;
-            }
-
-            @keyframes spin {
-                0% {
-                    transform: rotate(0deg);
-                }
-
-                100% {
-                    transform: rotate(360deg);
-                }
-            }
-
-            .hidden {
-                display: none;
-            }
-
-        </style>
-    </head>
-
-    <body>
-
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f5f0" />
+    <title>Excuse Generator 3000 — Award-Winning Excuse Generator</title>
+    <meta
+      name="description"
+      content="Generate clever, ridiculous excuses in seconds. First-place hackathon project from GitTogether, Microsoft Meetups Bengaluru, rebuilt for the modern web."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Excuse Generator 3000" />
+    <meta property="og:title" content="Out of excuses? We’ve got thousands." />
+    <meta
+      property="og:description"
+      content="Because reality is overrated. A first-place GitTogether hackathon project, rebuilt with a little too much care."
+    />
+    <meta property="og:image" content="/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Excuse Generator 3000. Out of excuses? We’ve got thousands. First place at GitTogether, Bengaluru."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Excuse Generator 3000 — Because reality is overrated."
+    />
+    <meta
+      name="twitter:description"
+      content="Clever excuses. Questionable explanations. A first-place hackathon idea, rebuilt."
+    />
+    <meta name="twitter:image" content="/og.png" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <!-- SITE_METADATA -->
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript
+      ><main>
         <h1>Excuse Generator 3000</h1>
-        <p>Need a hilarious excuse? Press the button below to get a random excuse!</p>
-
-        <!-- Loader that is hidden by default -->
-        <div class="loader hidden" id="loader"></div>
-
-        <!-- Excuse section -->
-        <div class="excuse" id="excuse">Your excuse will appear here!</div>
-        <button onclick="getExcuse()">Generate Excuse</button>
-
-        <script>
-            async function getExcuse () {
-                // Show the loader
-                document.getElementById('loader').classList.remove('hidden');
-                document.getElementById('excuse').innerHTML = '';
-
-                // Fetch the excuse from the Excuser API
-                const response = await fetch('https://excuser-three.vercel.app/v1/excuse/funny');
-                const data = await response.json();
-
-                // Hide the loader
-                document.getElementById('loader').classList.add('hidden');
-
-                // Display the excuse
-                document.getElementById('excuse').innerHTML = data[0].excuse;
-            }
-        </script>
-
-    </body>
-
+        <p>
+          Because reality is overrated. Enable JavaScript to generate excuses,
+          save favorites, and share.
+        </p>
+        <h2>Built in a hackathon. Won the room.</h2>
+        <p>
+          Creator Abhishek Verma recounts that the original prototype took first
+          place at GitTogether, a Microsoft Meetups event in Bengaluru, India.
+          This independently rebuilt version has no Microsoft affiliation or
+          endorsement.
+        </p>
+        <a href="https://axvrma.com">Abhishek Verma</a>
+      </main></noscript
+    >
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
