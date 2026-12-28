@@ -65,7 +65,7 @@ function metadata(siteUrl: string | undefined): Plugin {
       this.emitFile({
         type: "asset",
         fileName: "_headers",
-        source: `/*\n  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-${hash}'; style-src 'self'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self' https://excuser-three.vercel.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'none'; upgrade-insecure-requests\n  Referrer-Policy: no-referrer\n  X-Content-Type-Options: nosniff\n  X-Frame-Options: DENY\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n`,
+        source: `/*\n  Content-Security-Policy: default-src 'self'; script-src 'self' https://www.googletagmanager.com 'sha256-${hash}'; style-src 'self'; font-src 'self'; img-src 'self' https://*.google-analytics.com https://www.googletagmanager.com data: blob:; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://excuser-three.vercel.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'none'; upgrade-insecure-requests\n  Referrer-Policy: no-referrer\n  X-Content-Type-Options: nosniff\n  X-Frame-Options: DENY\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n`,
       });
     },
   };

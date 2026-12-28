@@ -21,3 +21,6 @@
   for = "/index.html"
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
+
+[context.production.environment]
+  VITE_GA_MEASUREMENT_ID = "G-7RCFF3T6MW"
