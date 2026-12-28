@@ -157,3 +157,13 @@ Run `npm audit` after dependency updates. A `minimatch` override selects the pat
 - Lighthouse scores and Core Web Vitals must be measured. Targets of 95+ are not claimed without audit evidence; see `docs/verification.md` for actual checks and remaining limits.
 
 Created by [Abhishek Verma](https://axvrma.com). [View the project on GitHub](https://github.com/axvrma/excuse-generator-3000).
+
+## License
+
+Licensed under the [Apache License 2.0](LICENSE). Copyright 2024-2026 [Abhishek Verma](https://axvrma.com).
+
+You are welcome to use, change and share this code. If you redistribute it or something built from it, keep the license and the attribution in [NOTICE](NOTICE), and state what you changed. Suggested credit:
+
+> Based on [Excuse Generator 3000](https://github.com/axvrma/excuse-generator-3000) by [Abhishek Verma](https://axvrma.com)
+
+Bundled fonts and Lucide icons keep their own licenses, included in `public/licenses`.
